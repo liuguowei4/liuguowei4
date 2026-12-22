@@ -20,6 +20,9 @@ Spot a missing “not” in a contract. Compare two PDFs side by side, entirely 
 
 **[下载便携版 · Download](https://github.com/liuguowei4/LocalDoc/releases/latest)** &nbsp;·&nbsp; [查看对比效果](https://github.com/liuguowei4/LocalDoc/blob/main/docs/demo-compare.png)
 
+<sub>Thanks to <a href="https://testingbot.com/open-source?utm_source=oss-project&amp;utm_medium=mention">TestingBot</a> for giving LocalDoc free access to cross-browser testing.<br>
+感谢 TestingBot 为 LocalDoc 免费提供跨浏览器测试服务。</sub>
+
 ### <img src="https://raw.githubusercontent.com/liuguowei4/px-to-units/main/web/logo.svg" width="25" height="25" align="absmiddle" alt=""> [px-to-units](https://github.com/liuguowei4/px-to-units) · CSS 单位转换
 
 Convert `px` to `vw`, `vh` or `rem` while keeping `1px` borders intact by default.  
