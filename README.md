@@ -35,4 +35,4 @@ Convert `px` to `vw`, `vh` or `rem` while keeping `1px` borders intact by defaul
 Test auto-replies and forwarding rules with a sample email before connecting your inbox.  
 想让旧邮箱自动回复新地址？先用模拟来信看看会回复什么、转发给谁。
 
-**[模拟来信 · Try a simulation](https://github.com/liuguowei4/MailRelay#先模拟一封来信)** &nbsp;·&nbsp; [Windows](https://github.com/liuguowei4/MailRelay/releases/latest) &nbsp;·&nbsp; [Docker](https://github.com/liuguowei4/MailRelay/blob/main/README.en.md#source-and-docker)
+**[模拟来信](https://github.com/liuguowei4/MailRelay#先模拟一封来信) · [Try a simulation](https://github.com/liuguowei4/MailRelay/blob/main/README.en.md#try-a-simulation)** &nbsp;·&nbsp; [Windows x64](https://github.com/liuguowei4/MailRelay/releases/latest) &nbsp;·&nbsp; [Docker](https://github.com/liuguowei4/MailRelay/blob/main/README.en.md#docker-compose)
