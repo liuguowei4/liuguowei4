@@ -28,7 +28,7 @@ Spot a missing “not” in a contract. Compare two PDFs side by side, entirely 
 Convert `px` to `vw`, `vh` or `rem` while keeping `1px` borders intact by default.  
 以 375px 宽的设计稿为例，`75px` 变成 `20vw`，细边框依然是 `1px`。
 
-**[在线试用 · Try online](https://liuguowei4.github.io/px-to-units/)** &nbsp;·&nbsp; [VS Code](https://marketplace.visualstudio.com/items?itemName=liuguowei4.px-to-units-vscode) &nbsp;·&nbsp; [Vite](https://github.com/liuguowei4/px-to-units#vite-插件) &nbsp;·&nbsp; [CLI](https://github.com/liuguowei4/px-to-units#命令行)
+**[在线试用 · Try online](https://liuguowei4.github.io/px-to-units/)** &nbsp;·&nbsp; [VS Code](https://marketplace.visualstudio.com/items?itemName=liuguowei4.px-to-units-vscode) &nbsp;·&nbsp; [PostCSS](https://github.com/liuguowei4/px-to-units#postcss-插件) &nbsp;·&nbsp; [Vite](https://github.com/liuguowei4/px-to-units#vite-插件) &nbsp;·&nbsp; [CLI](https://github.com/liuguowei4/px-to-units#命令行) &nbsp;·&nbsp; [Node.js API](https://github.com/liuguowei4/px-to-units#nodejs-api)
 
 ### <img src="https://raw.githubusercontent.com/liuguowei4/MailRelay/main/static/logo.svg" width="25" height="25" align="absmiddle" alt=""> [MailRelay](https://github.com/liuguowei4/MailRelay) · 自托管邮件自动化
 
