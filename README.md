@@ -15,10 +15,10 @@
 + The buyer may transfer this agreement.
 ```
 
-Spot a missing “not” in a contract. Compare two PDFs side by side, entirely offline.  
-合同里少了一个「不」？点一下差异，就能跳到两份原文的对应位置，哪怕页码已经变了。
+Spot a missing “not” in a contract. Compare PDFs offline. Click a change to jump to the matching page in each file, even when page numbers differ.  
+合同里少了一个「不」？离线并排比对两份 PDF。即使页码不同，点一下差异就能跳到各自对应的页面。
 
-**[下载便携版 · Download ZIP](https://github.com/liuguowei4/LocalDoc/releases/latest/download/LocalDoc-Portable.zip)** &nbsp;·&nbsp; [版本说明 · Release notes](https://github.com/liuguowei4/LocalDoc/releases/latest) &nbsp;·&nbsp; [查看对比效果](https://github.com/liuguowei4/LocalDoc/blob/main/docs/demo-compare.png)
+**[下载便携版 · Download ZIP](https://github.com/liuguowei4/LocalDoc/releases/latest/download/LocalDoc-Portable.zip)** &nbsp;·&nbsp; [版本说明 · Release notes](https://github.com/liuguowei4/LocalDoc/releases/latest) &nbsp;·&nbsp; [对比截图 · Screenshot](https://github.com/liuguowei4/LocalDoc/blob/main/docs/demo-compare.png)
 
 <sub>Thanks to <a href="https://testingbot.com/open-source?utm_source=oss-project&amp;utm_medium=mention">TestingBot</a> for giving LocalDoc free access to cross-browser testing.<br>
 感谢 TestingBot 为 LocalDoc 免费提供跨浏览器测试服务。</sub>
